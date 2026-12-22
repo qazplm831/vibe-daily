@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+proof/
+final/
+*.mp4
+.env

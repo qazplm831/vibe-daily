@@ -1,0 +1,4 @@
+interface:
+  display_name: "每日 Vibe 知识大赏"
+  short_description: "用前三秒提问、连续动画与证据核查制作纯音乐横竖屏科普片"
+  default_prompt: "请用 $vibe-daily 制作一期关于「为什么秋千越长，荡得越慢」的108秒无旁白视频，交付横竖屏成片。"
